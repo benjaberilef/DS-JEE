@@ -63,7 +63,11 @@ ecoleproject/
 └── pom.xml
 
 🧑‍💻 Auteur
+## 🧑‍💻 Auteurs  
 
-👩‍💻 Ilef Ben Jaber
-Étudiante en 3ᵉ année à ESPRIT School of Business
-Projet réalisé dans le cadre du DS JEE.
+👩‍💻 **Ilef Ben Jaber**  
+👩‍💻 **Samar Jalelli**  
+👨‍💻 **Mehrez Rebah**  
+
+Étudiants en 3ᵉ année à **ESPRIT School of Business**  
+Projet réalisé dans le cadre du **DS JEE**.
