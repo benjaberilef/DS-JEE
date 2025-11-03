@@ -1,6 +1,9 @@
 package com.illef.ecoleproject.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 import java.util.HashSet;
 import java.util.Set;
 
@@ -11,7 +14,11 @@ public class Cours {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @NotBlank(message = "Le titre du cours est obligatoire.")
+    @Size(min = 3, max = 100, message = "Le titre doit contenir entre 3 et 100 caractères.")
     private String titre;
+
+    @Min(value = 1, message = "La durée doit être d'au moins 1 heure.")
     private int duree; // en heures
 
     @ManyToOne

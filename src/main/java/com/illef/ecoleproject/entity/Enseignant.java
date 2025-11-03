@@ -1,6 +1,8 @@
 package com.illef.ecoleproject.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -11,7 +13,12 @@ public class Enseignant {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @NotBlank(message = "Le nom est obligatoire.")
+    @Size(min = 2, max = 50, message = "Le nom doit contenir entre 2 et 50 caractères.")
     private String nom;
+
+    @NotBlank(message = "La spécialité est obligatoire.")
+    @Size(min = 2, max = 100, message = "La spécialité doit contenir entre 2 et 100 caractères.")
     private String specialite;
 
     @OneToMany(mappedBy = "enseignant", cascade = CascadeType.ALL)
